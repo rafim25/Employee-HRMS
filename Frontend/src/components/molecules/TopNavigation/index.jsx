@@ -5,8 +5,8 @@ import sevenWingsLogo from '../../../Assets/images/logo/logo-dark.png';
 
 const TopNavigation = ({ onLoginClick, overlay = false }) => {
   const handleWhatsAppClick = () => {
-    const phoneNumber = '+919900220446';
-    const message = 'Hi, I would like to know more about your projects.';
+    const phoneNumber = '+919964009363';
+    const message = 'Hi, I would like to know more about Seven Wings Technologies.';
     window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
   };
 
